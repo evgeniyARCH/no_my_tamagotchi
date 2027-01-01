@@ -1,0 +1,14 @@
+{
+  "days": 7,
+  "pet": {
+    "name": "Тузик",
+    "satiety": 60,
+    "mood": 50,
+    "fatigue": 20
+  },
+  "actions": [
+    {"name": "Покормить", "satiety": 15, "mood": -5, "fatigue": 10},
+    {"name": "Поиграть", "satiety": -25, "mood": 20, "fatigue": 20},
+    {"name": "Уложить спать", "satiety": -15, "mood": 0, "fatigue": -30}
+  ]
+}
